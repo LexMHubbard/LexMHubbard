@@ -1,6 +1,6 @@
 ### Hi, I'm Lex 👋
 
-I'm a **Senior Android Engineer** based in the **Denver, Colorado** metro area with 8+ years of experience designing, building, and shipping production mobile applications. I specialize in modern Android architecture, intuitive UI/UX craft, and reliable offline-capable software built for real-world use.
+I'm a **Senior Android Engineer** based in the **Denver, Colorado** metro area with 10+ years of experience designing, building, and shipping production mobile applications. I specialize in modern Android architecture, intuitive UI/UX craft, and reliable offline-capable software built for real-world use.
 
 ---
 
